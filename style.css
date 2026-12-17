@@ -1,0 +1,92 @@
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #35424a;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+#bookList {
+    list-style: none;
+    padding: 0;
+}
+
+#bookList li {
+    padding: 8px 0;
+    border-bottom: 1px dotted #ddd;
+}
+
+#bookList li:last-child {
+    border-bottom: none;
+}
+
+#addBookForm div {
+    margin-bottom: 10px;
+}
+
+#addBookForm label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#addBookForm input[type="text"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#addBookForm button {
+    display: inline-block;
+    background: #5cb85c;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#addBookForm button:hover {
+    background: #4cae4c;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #35424a;
+    color: #ffffff;
+    margin-top: 30px;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Bookshelf - Fetch API Lab</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>📚 Community Bookshelf</h1>
+    </header>
+
+    <main>
+        <section id="books-display">
+            <h2>Available Books</h2>
+            <ul id="bookList">
+                <!-- Books will be listed here by JavaScript -->
+                <li>Loading books...</li>
+            </ul>
+        </section>
+
+        <section id="add-book-section">
+            <h2>Add a New Book</h2>
+            <form id="addBookForm">
+                <div>
+                    <label for="newBookTitle">Title:</label>
+                    <input type="text" id="newBookTitle" required>
+                </div>
+                <div>
+                    <label for="newBookAuthor">Author:</label>
+                    <input type="text" id="newBookAuthor" required>
+                </div>
+                <button type="submit">Add Book</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Fetch API Practice Lab</p>
+    </footer>
+
+    <script src="./mockApi.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
